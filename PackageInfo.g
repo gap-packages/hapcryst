@@ -67,6 +67,7 @@ Dependencies := rec(
                    ["GAPDoc", ">= 0.99"]
                    ],
   NeededSystemPackages := rec( Ubuntu := [["polymake"]] ),
+  NeededSystemPackages := rec( Ubuntu := [["polymake"]] ),
   ExternalConditions := [["polymake must be installed to calculate resolutions", "https://polymake.org"]],
 ),
 
