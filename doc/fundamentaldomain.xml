@@ -57,7 +57,7 @@ gap> Polymake(fd,"N_VERTICES");
   For an approximating polyhedron, every vertex is tested to find new
   inequalities. When all vertices have been considered or the number of new 
   inequalities already found exceeds
-  the value of <K>ineqThreshold</K>, a new approximating polyhedron in
+  the value of <K>ineqThreshold</K>, a new approximating polyhedron is
   calculated. The default for <K>ineqThreshold</K> is 200. Roughly speaking,
   a large threshold means shifting work from <K>polymake</K> to &GAP;, a small
   one means more calls of (and work for) <K>polymake</K>.
@@ -65,7 +65,7 @@ gap> Polymake(fd,"N_VERTICES");
   If the value of <Ref InfoClass="InfoHAPcryst"/> is 2 or more, for each
   approximation the number of vertices of the approximation, the number of
   vertices that have to be considered during the calculation, the number of
-  facets, and  new inequalities is shown.
+  facets, and  new inequalities are shown.
   <P/>
  
   Note that the algorithm chooses vertices in random order and also writes
@@ -186,7 +186,7 @@ gap> Polymake(fd,"N_VERTICES");
    If <A>G</A> is polycyclic, torsion freeness is tested using a representation
    as pcp group. Otherwise the stabilisers of the faces of the fundamental
    domain <A>poly</A> are calculated (<A>G</A> is torsion free if and only 
-   if it all these stabilisers are trivial).
+   if all these stabilisers are trivial).
   </Description>
 </ManSection>
 

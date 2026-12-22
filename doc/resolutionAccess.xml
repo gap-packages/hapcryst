@@ -116,7 +116,7 @@ necessary to keep the structure compatible with the usual Hap resolution.
 All methods listed below take a <C>HapResolution</C> in any representation. If
 the other arguments are compatible with the representation of the resolution,
 the returned value will be in the form defined by this representation. If the
-other arguments are in a different representation, &GAP;s method selection is
+other arguments are in a different representation, &GAP;'s method selection is
 used via <C>TryNextMethod()</C> to find an applicable method (a suitable representation).
 <P/>
 
@@ -207,7 +207,7 @@ word"/>
    Multiplies the letter <A>letter</A> with the group element <A>g</A> and
    returns the result. If <A>resolution</A> is in standard representation,
    <A>g</A> has to be an integer and <A>letter</A> has to be a pair of
-   integer. If <A>resolution</A> is in any other representation, <A>letter</A>
+   integers. If <A>resolution</A> is in any other representation, <A>letter</A>
    and <A>g</A> can be in a form compatible with that representation or in the
    standard form (in the latter case, the returned value will also have
    standard form).
@@ -316,7 +316,7 @@ representation to any other representation and back again.
 
 <Section><Heading>Special Methods for <K>HapResolutionRep</K></Heading>
 
-Some methods explicitely require the input to be in the standard
+Some methods explicitly require the input to be in the standard
 representation (<A>HapResolutionRep</A>). Two of these test if a word/letter is
 really in standard representation, the other ones are non-check versions of the
 universal methods.
@@ -325,7 +325,7 @@ universal methods.
  <Meth Name="IsFreeZGLetter" Arg="resolution term letter"/>
  <Returns>boolean</Returns>
   <Description>
-   Checks if <A>letter</A> is an valid letter (word of length 1) in standard
+   Checks if <A>letter</A> is a valid letter (word of length 1) in standard
    representation of the <A>term</A>th module of <A>resolution</A>.
   </Description>
 </ManSection>

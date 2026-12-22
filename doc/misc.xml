@@ -12,7 +12,7 @@ group calculations and were missing in standard &GAP;.
 
 <ManSection>
   <Meth Name="VectorModOne" Arg="v"/>
-<Returns>Rational vector of the same length with enties in <M>[0,1)</M></Returns>
+<Returns>Rational vector of the same length with entries in <M>[0,1)</M></Returns>
  <Description>
   For a rational vector <Arg>v</Arg>, this returns the vector with all entries
   taken "mod 1".
@@ -80,7 +80,7 @@ written as a space of <M>n+1</M> tuples with <M>n+1</M>st entry
   <Description>
    A basis change <Arg>transform</Arg> of an <M>n</M> dimensional
    space induces a transformation on affine mappings on this space.
-   If <Arg>mat</Arg> is a affine matrix (in particular, it is
+   If <Arg>mat</Arg> is an affine matrix (in particular, it is
    <M>(n+1)\times (n+1)</M>), this method returns the image of
   <Arg>mat</Arg> under the basis transformation induced by
   <Arg>transform</Arg>.
@@ -150,11 +150,11 @@ represents the inequality <M>0\leq v_0+v_1 x_1+\ldots + v_n x_n</M>.
   <Returns>vector of length <C>Length(v1)+1</C></Returns>
   <Description>
    Calculates the inequality defining the half-space containing <A>v1</A> such
-   that <C><A>v1</A>-<A>v2</A></C> is perpendicular on the bounding
+   that <C><A>v1</A>-<A>v2</A></C> is perpendicular to the bounding
    hyperplane. And <C>(<A>v1</A>-<A>v2</A>)/2</C> is contained in the bounding
    hyperplane.<Br/>
    If the matrix <A>gram</A> is given, it is used as the gramian
-   matrix. Otherwiese, the standard scalar product is used. It is not checked
+   matrix. Otherwise, the standard scalar product is used. It is not checked
    if <A>gram</A> is positive definite or symmetric.
   </Description>
 </ManSection>

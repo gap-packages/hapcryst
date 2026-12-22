@@ -25,7 +25,7 @@ represents the image of the contraction. So the entry <C>[g,im]</C> in the
 <C>k</C>th component of the list <C>.map</C> means that the <C>k</C>th free
 generator of the corresponding module multiplied with the group element
 represented by <C>g</C> is mapped to <C>im</C> under the partial contracting
-homotopy. Note that the data type of <C>g</C> or <C>im</C> are not fixed at
+homotopy. Note that the data type of <C>g</C> or <C>im</C> is not fixed at
 this level. They must be specified by the sub representations. Also, <C>im</C>
 need not represent the actual image under a contracting homotopy. It is
 possible to just store a bit of information that is then used to generate the

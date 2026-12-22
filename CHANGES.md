@@ -103,13 +103,13 @@ In `FundamentalDomainBieberbach`:
 -  should now be a little bit faster.
    (Use of `WhichSideOfHyperplaneNC`,
     Set->List modifications in the main procedure and newInequalities
-    the elimination of a unnecessary polymake call)
+    the elimination of an unnecessary polymake call)
 
 In `FaceLatticAndBoundary`:
 - doesn't end with a large demand for memory any more.
 - the hasse diagram now contains pairs [gen,groupringel] of integer `<gen>` and 
   group ring element `<groupringel>` to say that the `<gen>`th entry of the boundary
-  vector is `<groupringel>`. This is then turned in a vector by the boundary 
+  vector is `<groupringel>`. This is then turned into a vector by the boundary 
   function. So no change in behaviour for the user.
 
 In `ResolutionFromFLandBoundary`:
