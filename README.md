@@ -67,7 +67,7 @@ The following packages are not required but suggested:
 
 Calculating resolutions of Bieberbach groups involves convex hull
 computations. `polymake` by default uses `cdd` to compute convex hulls.
-Experiments suggest that `lrs` is the more suitable algorithm for the
+Experiments suggest that `lrs` is a more suitable algorithm for the
 convex hull computations done in HAPcryst than the standard `cdd`. You
 can change the behaviour of `polymake` by editing the file
 `<homedir>/.polymake/prefer.pl`. It should contain a section like this;

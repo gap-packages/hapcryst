@@ -6,7 +6,7 @@ Ellis. It uses geometric methods to calculate resolutions for
 crystallographic groups. 
 
 In this manual, we will use the terms "space group" and
-"crystallographic group" synonymous. As usual in &GAP;, group elements
+"crystallographic group" synonymously. As usual in &GAP;, group elements
 are supposed to act from the right. To emphasize this fact, some
 functions have names ending in "OnRight" (namely those, which rely on
 the action from the right). This is also meant to make work with
@@ -91,7 +91,7 @@ The following &GAP; packages are not required but highly recommended:
 
 Calculating resolutions of Bieberbach groups involves convex hull
 computations. polymake by default uses cdd to compute convex
-hulls. Experiments suggest that lrs is the more suitable algorithm for
+hulls. Experiments suggest that lrs is a more suitable algorithm for
 the computations done in HAPcryst than the default cdd. You can change the
 behaviour of by editing the file "yourhomedirectory/.polymake/prefer.pl". It
 should contain a section like this (just make sure lrs is before cdd,
@@ -145,7 +145,7 @@ file or by using <Ref Var="SetHAPcrystDataDirectory"/>.
 
 <Package>HAPcryst</Package> itself does only have one global variable, namely
 <Ref InfoClass="InfoHAPcryst"/>. 
-The location of files generated for interaction with polymake are determined by
+The location of files generated for interaction with polymake is determined by
 the <Package>polymaking</Package>.
 
 <ManSection>

@@ -46,7 +46,7 @@
   <Description>
    Returns <K>true</K> if <A>letter</A> has the form of a letter (a module
    element with exactly one non-zero entry which has exactly one non-zero
-   coefficient) a module of <A>resolution</A> in the
+   coefficient) of a module of <A>resolution</A> in the
    <K>HapLargeGroupResolution</K> representation. Note that it is not tested if
    <A>letter</A> actually is a letter in any term of <A>resolution</A>
   </Description>

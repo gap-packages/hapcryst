@@ -236,7 +236,7 @@ of the orbit can be calculated using the following functions.
     <Meth Name="ShiftedOrbitPart" Arg="point, orbitpart"/>
    <Returns>Set of vectors </Returns>
    <Description>
-    Takes each vector in <A>orbitpart</A> to the cube unit cube centered in
+    Takes each vector in <A>orbitpart</A> to the unit cube centered in
     <A>point</A>.
    </Description>
 </ManSection>
